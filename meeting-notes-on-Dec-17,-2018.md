@@ -12,9 +12,9 @@ Notes:
   * 2018 has been a good season and we believe that we could do better in next season with all lessons learned.
   * most team members showed interests to participate in the next season and would like to practice off season.  Others are undecided.
   * the team has interest to meet once a week for 2-3 hours to improve the following areas in spring,
-    * learning hardware, e.g. chassis design, motor, gyro, distance sensor, vision detection
-    * learning java
-    * CAD
+    1 learning hardware, e.g. chassis design, motor, gyro, distance sensor, vision detection
+    1 learning java
+    1 CAD
   * outreach
     * teach and/or train FLL teams in Noelani or Kahala Elementary for a few times
     * potentially take over an outreach program currently run by seniors who need to hand down the program
