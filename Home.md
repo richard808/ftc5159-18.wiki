@@ -7,7 +7,7 @@ We hold regular meetings.  The following is the meeting notes.
  * [Jan 11, 2019](meetings/Jan-11,-2019) 
  * [Jan 18, 2019](meetings/Jan-18,-2019) 
  * [Jan 25, 2019](meetings/Jan-25,-2019) 
- * [Feb 25, 2019](meetings/Feb-8,-2019) 
+ * [Feb 8, 2019](meetings/Feb-8,-2019) 
 
 
   
