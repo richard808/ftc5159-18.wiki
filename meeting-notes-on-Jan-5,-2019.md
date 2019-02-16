@@ -2,13 +2,14 @@ Date: Jan 5, 2019
 
 me: 8:30am - 11:00am  
 
-Place: LL at Punahou School  
+Place: KRLL at Punahou School  
 
-Attendees: 4 members, Albert, Anna, Eddie, Ir, with Coach Richard  
+Attendees: 4 members, Albert, Anna, Eddie, Iris, with Coach Richard  
 
 Goal: Learn Onshape and learn building fundamentals FRC robot  
 
 Notes:  
+
 * FRC Kickoff  
 * Learned FRC game 
 * Learned onshape  
