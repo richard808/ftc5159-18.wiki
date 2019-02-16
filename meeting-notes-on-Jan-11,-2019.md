@@ -14,6 +14,7 @@ Notes:
     * Creating a hexagon and extruding
     * Then we added the mills to the hexagon
   * We also talked about how Onshape is essential to out daily lives
+
 TODO:
   * Finish working on windmill design
        * Make the mills slanted
