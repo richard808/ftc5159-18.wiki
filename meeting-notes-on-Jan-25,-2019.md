@@ -4,7 +4,7 @@ Time: 3:15pm - 4:30pm
 
 Place: Gates LC at Punahou School & BLC  
 
-Attendees: Everyone  
+Attendees: Anna, Albert, Eddie, Ian, Iris, Brayden  
 
 Goal: Learn Onshape   
 
