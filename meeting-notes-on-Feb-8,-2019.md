@@ -4,7 +4,7 @@ Time: 3:15pm - 5:0pm
 
 Place: Gates LC at Punahou School  
 
-Attendees: 6 members, Albert, Anna, Brayden, Eddie, Ian, Iris with Uncle Phil and Mr. Adams  
+Attendees: 5 members, Albert, Anna, Eddie, Ian, Iris with Uncle Phil and Mr. Adams  
 
 Goal: Continue learning Onshape  
 
