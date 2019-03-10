@@ -9,4 +9,4 @@ Attendees: 5 members, Albert, Anna, Eddie, Ian, and Iris with Mr. Adams
 Goal: Configure robot and add encoders
 Notes:
  * connected hub to robot and added encoders
- * 
+ * looked at circuit website and strong magnet with Mr. Adams
