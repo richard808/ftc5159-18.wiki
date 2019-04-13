@@ -1,4 +1,4 @@
-Today, Saturday, was the FRC robotics competition.  A few of us went to watch it.
+Today, Saturday, was the FRC robotics competition.  A few of us went to watch it.  
 Members present: Anna, Albert, Eddie, Iris
 
  * 35 teams compete in qualifying matches  
