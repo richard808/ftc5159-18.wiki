@@ -10,4 +10,3 @@ Goal: Build holonomic drive train, learn about circuits with Mr. Adams.
 
 Notes:
  * Today, we worked on building our holonomic drive train. We finished the frame.
- * 
