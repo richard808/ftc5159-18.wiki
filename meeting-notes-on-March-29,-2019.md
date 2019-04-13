@@ -9,6 +9,6 @@ Attendees: 5 members, Albert, Anna, Eddie, Ian, and Iris with Mr. Adams
 Goal: Finish prototype robot  
 
 Notes:
-* Continued to work on robot
+* Continued to work on robot  
 * Talked about energy transfer with 3 balls (large, medium, & small)  
 * Conducting/making energy with magnets  
