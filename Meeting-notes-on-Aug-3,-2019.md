@@ -4,7 +4,7 @@ Time: 3:30pm - 5:30pm
 
 Place: Coach's home  
 
-Attendees: 5 members, Albert, Anna, Eddie, Felicia, Brayden, and Iris  
+Attendees: 5 members, Albert, Anna, Eddie, Felicia, Brayden, and Iris   
 
 Goal: Attach new hub, motor hub, and servo hub  
 
@@ -13,5 +13,5 @@ Notes:
  * Work on the elevator  
 
 TODO:    
- * Break a wire and add convert the wire to a red and black head    
+ * Break a wire and place connectors on wires      
  * Attach the new electronics to the robot  
