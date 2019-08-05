@@ -1,21 +1,18 @@
-Date: ___ _, 2019  
+Date: Aug __, 2019 
 
-Time: 3:30pm - 5:30pm   
+Time: 3:15pm - 5:00pm  
 
-Place:  _________  
+Place: Gates LC at Punahou School and Academy Science Center, classroom M102  
 
-Attendees: 6 members, Albert, Anna, Brayden, Eddie, Iris, Felicia  
+Attendees: 6 members, Albert, Anna, Eddie, Felicia, Brayden, and Iris 
 
-Goal:   
- •  
-
-Notes:  
- •    
- •   
-
+Goal: 
+ 
+Notes:
+ *  
+ *  
+ *  
+ * 
 TODO:  
- •  
- •    
- •    
-
-Remember to put two spaces after each line.  
+ *  
+ * 
