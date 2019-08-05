@@ -4,7 +4,7 @@ Time: 3:30pm - 5:30pm
 
 Place: Coach's home  
 
-Attendees: 5 members, Albert, Anna, Eddie, Felicia, Brayden, and Iris   
+Attendees: 5 members, Albert, Anna, Eddie, Brayden, and Iris   
 
 Goal: Attach new hub, motor hub, and servo hub  
 
