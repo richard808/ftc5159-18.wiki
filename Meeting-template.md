@@ -6,11 +6,11 @@ Place:  _________
 
 Attendees: 6 members, Albert, Anna, Brayden, Eddie, Iris, Felicia  
 
-Goal: Fix the elevator on the robot & organize the program  
+Goal:   
 
 Notes:  
-  * 
-  *
+  *   
+  *  
 
 TODO:  
   *   
