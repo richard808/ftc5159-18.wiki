@@ -9,10 +9,10 @@ Attendees: 6 members, Albert, Anna, Eddie, Felicia, Brayden, and Iris
 Goal: 
  
 Notes:
- *  
- *  
- *  
- * 
+ * .  
+ * .  
+ * .  
+ * . 
 TODO:  
- *  
- * 
+ * .  
+ * . 
