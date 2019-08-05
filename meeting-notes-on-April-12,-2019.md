@@ -11,4 +11,5 @@ Notes:
  * continued work on robot chassis 
  * learned about pulley systems with Mr. Adams 
  * split into two groups and put together pulley systems of one, two, and three pulleys 
- * analyzed ratios of length of string pulled by hand and how far off the ground the weight lifted 
+ * analyzed ratios of the length of string pulled by hand and how far off the ground the weight lifted 
+ *
