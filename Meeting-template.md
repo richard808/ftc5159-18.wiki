@@ -7,6 +7,7 @@ Place:  _________
 Attendees: 6 members, Albert, Anna, Brayden, Eddie, Iris, Felicia  
 
 Goal:   
+  *  
 
 Notes:  
   *   
