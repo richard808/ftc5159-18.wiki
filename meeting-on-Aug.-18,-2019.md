@@ -6,7 +6,7 @@ Place: Coach's house
 
 Attendees: 6 members, Albert, Anna, Eddie, Felicia, Brayden, and Iris 
 
-Goal: Fix elevator and hub on robot  
+Goal: Fix elevator and place hub on the robot  
  
 Notes:
  * The hub was connect on the robot with zip ties so bought some screws and replaced it
