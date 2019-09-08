@@ -1,20 +1,20 @@
-stone: 4x8, 4?5?
+stone: 4x8, 4?5?  
 
-capstone
+capstone  
 
-24 stones on each side
-12 stones on field
+24 stones on each side  
+12 stones on field  
 
 auto
-a: 10, place building foundation into building site
-b 2 each stone and robot in building zone
-c 10 skystone for 1st or 2nd stone to zone
-d 5 parking on the line of your own skybridge
-e 2  each on foundation
+a: 10, place building foundation into building site  
+b 2 each stone and robot in building zone  
+c 10 skystone for 1st or 2nd stone to zone  
+d 5 parking on the line of your own skybridge  
+e 2  each on foundation  
 
-1: in building zone and trash team, a, c/b, dLeft/Right
-2: in building zone and good team, a, wait out, dLeft/Right
-3: in loading zone and good team, c/b, dLeft/Right
+1: in building zone and trash team, a, c/b, dLeft/Right  
+2: in building zone and good team, a, wait out, dLeft/Right  
+3: in loading zone and good team, c/b, dLeft/Right  
 
 
 1:30pm
