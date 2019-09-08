@@ -17,20 +17,20 @@ e 2  each on foundation
 3: in loading zone and good team, c/b, dLeft/Right  
 
 
-1:30pm
-1 cross under your own
-1 put on foundation
+1:30pm  
+1 cross under your own  
+1 put on foundation  
 
-JUST DO IT
+JUST DO IT  
 
-end game
-h: 5 capstone on skyscraper + 1 point on per floor
-i: 15 move foundation out of site
-j 5 parking on site
-2 each level for tallest skyscraper
+end game  
+h: 5 capstone on skyscraper + 1 point on per floor  
+i: 15 move foundation out of site  
+j 5 parking on site  
+2 each level for tallest skyscraper  
 
-Plan: i, h, j
+Plan: i, h, j  
 
 
-site: 2x2 tringle
+site: 2x2 tringle  
 
