@@ -1,4 +1,4 @@
-Date: Aug __, 2019 
+Date: Sep __, 2019 
 
 Time: 3:15pm - 5:00pm  
 
